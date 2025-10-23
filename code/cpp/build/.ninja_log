@@ -1,0 +1,5 @@
+# ninja log v7
+13	309	7829431212939007	CMakeFiles/matrix_benchmark.dir/src/matrix_utils.cpp.obj	7dc9ec80883070d4
+22	311	7829432380231710	CMakeFiles/matrix_benchmark.dir/src/matrix_utils.cpp.obj	7dc9ec80883070d4
+13	724	7829432380131231	CMakeFiles/matrix_benchmark.dir/src/benchmark.cpp.obj	3f17c84d31cd53b4
+725	861	7829432387257304	matrix_benchmark.exe	c88bd46134582d2e

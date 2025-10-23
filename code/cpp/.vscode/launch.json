@@ -1,0 +1,15 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Run C++ Benchmark",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/build/matrix_benchmark.exe",
+            "args": ["512", "3"], 
+            "cwd": "${workspaceFolder}",
+            "environment": [],
+            "stopAtEntry": false
+        }
+    ]
+}

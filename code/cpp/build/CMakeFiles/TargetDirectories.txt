@@ -1,0 +1,3 @@
+C:/Users/laura/OneDrive/Escritorio/BigData/Individual1/code/cpp/build/CMakeFiles/matrix_benchmark.dir
+C:/Users/laura/OneDrive/Escritorio/BigData/Individual1/code/cpp/build/CMakeFiles/edit_cache.dir
+C:/Users/laura/OneDrive/Escritorio/BigData/Individual1/code/cpp/build/CMakeFiles/rebuild_cache.dir
